@@ -1,2 +1,9 @@
-const namets: string = 'prueba ts---';
-console.log('holas',namets);
+import { Server } from "./presentation/server";
+
+( async () => {
+    main();
+})();
+
+function main() {
+    Server.start();
+}
