@@ -16,5 +16,8 @@
     "rimraf": "^6.1.5",
     "ts-node-dev": "^2.0.0",
     "typescript": "^5.1.6"
+  },
+  "dependencies": {
+    "cron": "^5.0.0"
   }
 }
